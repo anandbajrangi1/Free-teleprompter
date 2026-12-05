@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Prompter Screen Frame -->
+    <path
+        android:fillColor="#1F212D"
+        android:pathData="M30,26 h48 c3.3,0 6,2.7 6,6 v44 c0,3.3 -2.7,6 -6,6 h-48 c-3.3,0 -6,-2.7 -6,-6 v-44 c0,-3.3 2.7,-6 6,-6 z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#6C63FF"
+        android:strokeWidth="2.5"
+        android:pathData="M30,26 h48 c3.3,0 6,2.7 6,6 v44 c0,3.3 -2.7,6 -6,6 h-48 c-3.3,0 -6,-2.7 -6,-6 v-44 c0,-3.3 2.7,-6 6,-6 z" />
+    <!-- Recording Indicator Dot (Red) -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M34,33 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <!-- Camera Lens / Focus Reticle -->
+    <path
+        android:fillColor="#6C63FF"
+        android:pathData="M69,32 h5 v2 h-5 z M74,32 v5 h-2 v-5 z" />
+    <!-- Teleprompter Flowing Text Lines -->
+    <path
+        android:fillColor="#8B80FF"
+        android:pathData="M32,42 h32 c1.1,0 2,0.9 2,2 s-0.9,2 -2,2 h-32 c-1.1,0 -2,-0.9 -2,-2 s0.9,-2 2,-2 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,50 h44 c1.1,0 2,0.9 2,2 s-0.9,2 -2,2 h-44 c-1.1,0 -2,-0.9 -2,-2 s0.9,-2 2,-2 z" />
+    <path
+        android:fillColor="#8B80FF"
+        android:pathData="M32,58 h26 c1.1,0 2,0.9 2,2 s-0.9,2 -2,2 h-26 c-1.1,0 -2,-0.9 -2,-2 s0.9,-2 2,-2 z" />
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M32,66 h16 c1.1,0 2,0.9 2,2 s-0.9,2 -2,2 h-16 c-1.1,0 -2,-0.9 -2,-2 s0.9,-2 2,-2 z" />
+    <!-- Play arrow / eye tracking symbol -->
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M66,62 l10,6 l-10,6 z" />
+</vector>

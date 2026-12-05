@@ -1,0 +1,6 @@
+{
+  "name": "Prompter Pro",
+  "description": "Professional teleprompter with voice-activated auto-scrolling, high-res camera recording, AI script assistant, and flexible studio controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
